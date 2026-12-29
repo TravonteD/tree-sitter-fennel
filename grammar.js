@@ -22,7 +22,9 @@ module.exports = grammar({
   ],
 
   rules: {
-    program: $ => repeat($._sexp),
+    program: $ => seq(optional($.shebang_comment), repeat($._sexp)),
+
+    shebang_comment: $ => token(seq('#!', /.*/)),
 
     _sexp: $ => choice(
       $._special_form,

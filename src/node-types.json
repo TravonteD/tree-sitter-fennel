@@ -2602,6 +2602,10 @@
           "named": true
         },
         {
+          "type": "shebang_comment",
+          "named": true
+        },
+        {
           "type": "string",
           "named": true
         },
@@ -4329,6 +4333,10 @@
   {
     "type": "set",
     "named": false
+  },
+  {
+    "type": "shebang_comment",
+    "named": true
   },
   {
     "type": "symbol",
