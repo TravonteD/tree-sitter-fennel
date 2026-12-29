@@ -1,0 +1,21 @@
+===
+shebang
+===
+
+#!/usr/bin/env fennel
+(fn greet [name]
+  (.. "hello " name))
+
+---
+
+(program
+  (shebang_comment)
+  (fn
+    name: (symbol)
+    (parameters
+      (binding
+        (symbol)))
+    (list
+      (symbol)
+      (string)
+      (symbol))))
